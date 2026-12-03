@@ -1,0 +1,113 @@
+*{
+    margin:0px;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+background: url(../img/OIP.webp);
+background-size: 100%;
+}
+.container{
+  position: relative;
+  margin: 0 auto;
+  width: 1200px;
+}
+
+.header{
+margin-top:5px;
+margin-bottom:5px ;
+border-radius:5px;
+padding-top:20px;
+width: 1200px;
+height: 80px;
+text-align: center;
+background: #e05600;
+background: linear-gradient(90deg, rgba(224, 86, 0, 1) 14%, rgba(251, 255, 0, 1) 100%);
+}
+.header__nav{
+padding-top:10px;
+text-align: center;
+border-radius:5px;
+width: 1200px;
+height: 50px;
+background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 25%);
+}
+.main{
+margin-top:5px;
+margin-bottom:5px ;
+}
+.fact{
+    width: 397px;
+    height: 400px;
+    padding: 20px;
+    border:1px solid black;
+    border-radius: 5px;
+    display: inline-block;
+    vertical-align: top;
+    background: white;
+}
+.fact__title{
+   text-align: center;
+   padding-top:10px;
+   width: 320px;
+   height: 60px;
+   background: #020024;
+   background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 25%);
+}
+.fact__img{
+  height: 200px;
+}
+.list{
+    width: 397px;
+    height: 400px;
+    padding: 20px;
+    border:1px solid black;
+    border-radius: 5px;
+    display: inline-block;
+    vertical-align: top;
+    background: white;
+}
+.list__title{
+   text-align: center;
+   padding-top:10px;
+   width: 320px;
+   height: 60px;
+   background: #020024;
+   background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 25%);
+}
+.list__img{
+  height: 200px;
+}
+.tradition{
+    width: 397px;
+    height: 400px;
+    padding: 20px;
+    border:1px solid black;
+    border-radius: 5px;
+    display: inline-block;
+    vertical-align: top;
+    background: white;
+}
+.tradition__title{
+   text-align: center;
+   padding-top:10px;
+   width: 320px;
+   height: 60px;
+   background: #020024;
+   background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 25%);
+}
+.tradition__img{
+  height: 200px;
+}
+.footer{
+width: 1200px;
+height: 100px;
+text-align: center;
+margin-top:5px;
+margin-bottom:5px ;
+border-radius:5px;
+padding-top:20px;
+background-color: #918bff;
+display: inline-block;
+}
